@@ -2,9 +2,11 @@
 
 The application is working. Improve it with the following:
 
-- Improve UI/UX (layout, styling, clarity)
+- Improve the background by making it shades of pink.
 - Refactor any messy or unclear code
-- Add one new feature: <<REPLACE>>
+- Add other options in the "dessert builder" section to make the game a bit more challeneging, but players still have to click all of the steps in the right order.
+- The game should end when a customer is missed.
+- Make a new line for each rule in the "How to Play" section so that the rules are easier to read. 
 
 ---
 
