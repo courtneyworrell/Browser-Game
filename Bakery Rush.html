@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bakery Rush</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="hero">
+      <div>
+        <p class="eyebrow">Browser Baking Game</p>
+        <h1>Bakery Rush</h1>
+        <p class="hero-copy">
+          Build cookies and cupcakes, serve each customer before their timer runs out,
+          and keep the bakery line smiling.
+        </p>
+      </div>
+      <div class="hero-actions">
+        <button id="pause-button" class="secondary-button" type="button">Pause</button>
+        <button id="restart-button" class="primary-button" type="button">Restart Game</button>
+      </div>
+    </header>
+
+    <section class="instructions panel">
+      <h2>How To Play</h2>
+      <ol class="rules-list">
+        <li>Click a customer to prepare their order.</li>
+        <li>Build the dessert by clicking the correct steps in the right order.</li>
+        <li>Ignore the extra ingredient options that do not belong in the selected dessert.</li>
+        <li>Serve the finished dessert before the timer above the customer's head reaches zero.</li>
+        <li>Serve in time to make the customer happy, remove the order icon, and trigger confetti.</li>
+        <li>You can pause the round at any time and resume without restarting.</li>
+        <li>If any customer is missed, the game ends immediately.</li>
+      </ol>
+    </section>
+
+    <section class="stats-grid">
+      <div class="stat-card">
+        <span>Score</span>
+        <strong id="score">0</strong>
+      </div>
+      <div class="stat-card">
+        <span>Served</span>
+        <strong id="served-count">0</strong>
+      </div>
+      <div class="stat-card">
+        <span>Missed</span>
+        <strong id="missed-count">0</strong>
+      </div>
+      <div class="stat-card">
+        <span>Time Left</span>
+        <strong id="game-timer">120s</strong>
+      </div>
+    </section>
+
+    <main class="layout-grid">
+      <section class="panel">
+        <div class="section-head">
+          <h2>Customer Line</h2>
+          <p>Pick a waiting customer, build exactly what they asked for, then serve it fast.</p>
+        </div>
+        <div id="customer-list" class="customer-list"></div>
+      </section>
+
+      <section class="panel">
+        <div class="section-head">
+          <h2>Bake Station</h2>
+          <p>Use the buttons to assemble the selected dessert one part at a time.</p>
+        </div>
+
+        <div class="station-block">
+          <span class="station-label">Selected Customer</span>
+          <div id="selected-order" class="selected-order empty-card">Choose a customer to begin.</div>
+        </div>
+
+        <div class="station-block">
+          <span class="station-label">Dessert Builder</span>
+          <div id="builder-preview" class="builder-preview">
+            <div id="builder-name" class="builder-name">No dessert started</div>
+            <div id="builder-parts" class="builder-parts">Parts: none</div>
+          </div>
+        </div>
+
+        <div class="station-block">
+          <span class="station-label">Add Parts</span>
+          <div id="part-buttons" class="part-buttons"></div>
+          <p class="builder-hint">Only one step is correct at a time, even though extra options appear.</p>
+        </div>
+
+        <div class="station-actions">
+          <button id="clear-button" class="secondary-button" type="button">Clear Dessert</button>
+          <button id="serve-button" class="primary-button" type="button">Serve Dessert</button>
+        </div>
+
+        <div id="message-box" class="message-box">Select a customer to start building.</div>
+      </section>
+    </main>
+  </div>
+
+  <div id="celebration-layer" class="celebration-layer" aria-hidden="true"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
