@@ -8,7 +8,7 @@ IMPORTANT:
 ---
 
 ## Goal
-Create a browser-based <<REPLACE: app/game type>> that allows users to <<REPLACE: main objective>>.
+Create a browser-based baking game that allows users to manage a bakery by both baking and serving customers in a timely manner.
 
 ---
 
@@ -28,15 +28,15 @@ The application must include:
 - At least 2 interactive features
 
 Custom Features:
-- Feature 1: <<REPLACE>>
-- Feature 2: <<REPLACE>>
+- Feature 1: Each customer should be served in under one minute, and a small timer should be displayed over each customers head so that the player knows how much time is remaining. 
+- Feature 2: Customers should have a sad face and bakery item above their head before they get their dessert, and a happy face and removed bakery item after they are served their dessert. 
 
 ---
 
 ## Behavior & Logic
-- User action: <<REPLACE>>
+- User action: Build parts of cookie or cupcake that customer asks for, and serve dessert before 
 - System response: <<REPLACE>>
-- Success condition: <<REPLACE>>
+- Success condition: Confetti falls from screen when dessert is served, 
 
 ---
 
